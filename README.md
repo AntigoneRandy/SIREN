@@ -224,3 +224,5 @@ Feel free to contact Boheng Li (randy.bh.li@foxmail.com or via GitHub issue) if 
   organization={IEEE Computer Society}
 }
 ```
+
+Note: Paper updates (including corrections to plotting errors and minor typos in the published version) are documented on the [Paper Updates](https://github.com/AntigoneRandy/SIREN/wiki/Paper-Updates) wiki page.
