@@ -1,6 +1,6 @@
 # SIREN (S&P 2025)
 
-This repository contains the official implementation for "Towards Reliable Verification of Unauthorized Data Usage in Personalized Text-to-Image Diffusion Models" (IEEE S&P 2025).
+This repository contains the official implementation for "Towards Reliable Verification of Unauthorized Data Usage in Personalized Text-to-Image Diffusion Models" (IEEE S&P 2025). Paper updates (including corrections to plotting errors and minor typos) are documented on the [Paper Updates](https://github.com/AntigoneRandy/SIREN/wiki/Paper-Updates) page.
 
 ## Setup Instructions
 This section provides a detailed guide to prepare the environment and execute the SIREN project. Please adhere to the steps outlined below.
@@ -224,5 +224,3 @@ Feel free to contact Boheng Li (randy.bh.li@foxmail.com or via GitHub issue) if 
   organization={IEEE Computer Society}
 }
 ```
-
-Note: Paper updates (including corrections to plotting errors and minor typos in the published version) are documented on the [Paper Updates](https://github.com/AntigoneRandy/SIREN/wiki/Paper-Updates) wiki page.
